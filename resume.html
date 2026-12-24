@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume - T Jeevan Sai Yadav</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Common Navigation Bar -->
+    <nav class="navbar">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="resume.html" class="nav-link active">Resume</a>
+        <a href="biodata.html" class="nav-link">Bio-data</a>
+    </nav>
+
+    <!-- Main Content Container -->
+    <div class="container">
+        <div class="header-section">
+            <h1>RESUME</h1>
+            <h2 class="student-name">T Jeevan Sai Yadav</h2>
+            <p class="subtitle">Computer Science and Engineering | Bangalore Institute of Technology</p>
+            <!-- Print Resume Button using JavaScript window.print() -->
+            <button type="button" class="btn" onclick="printResume()">Print Resume</button>
+        </div>
+
+        <!-- Educational Qualifications Table -->
+        <div class="section">
+            <h3>Educational Qualifications</h3>
+            <div class="table-wrapper">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Sl. No.</th>
+                            <th>Qualification</th>
+                            <th>Institution</th>
+                            <th>Year</th>
+                            <th>Percentage/CGPA</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>10th</td>
+                            <td>Accord School</td>
+                            <td>2021</td>
+                            <td>65%</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>12th</td>
+                            <td>Sri Chaitanya Jr College</td>
+                            <td>2023</td>
+                            <td>98%</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>B.E. (CSE)</td>
+                            <td>Bangalore Institute of Technology</td>
+                            <td>2028 (Expected)</td>
+                            <td>9.31 CGPA</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Technical Skills Section with jQuery Toggle Button -->
+        <div class="section">
+            <h3>Technical Skills</h3>
+            <button type="button" id="toggle-skills-btn" class="btn btn-small">Show / Hide Technical Skills</button>
+            <div id="skills-section">
+                <ul class="item-list">
+                    <li><strong>Programming Languages:</strong> C, C++, Java, Python</li>
+                    <li><strong>Database:</strong> Oracle, DBMS, SQL</li>
+                    <li><strong>AI/ML:</strong> Machine Learning, Deep Learning, Data Science, NLP</li>
+                    <li><strong>Tools and Platforms:</strong> Git, GitHub, AWS</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Projects Section -->
+        <div class="section">
+            <h3>Projects</h3>
+            <ul class="item-list">
+                <li>
+                    <strong>Hostel Management System:</strong>
+                    A software application designed to manage student room allocation, attendance, and hostel fee records efficiently.
+                </li>
+                <li>
+                    <strong>Intelligent AI Investment Advisor:</strong>
+                    An AI-based system that analyzes financial trends and user preferences to provide data-driven investment recommendations.
+                </li>
+            </ul>
+        </div>
+
+        <!-- Certifications Section -->
+        <div class="section">
+            <h3>Certifications</h3>
+            <ul class="item-list">
+                <li>
+                    <strong>Google Cloud Certification:</strong>
+                    Validates foundational understanding of cloud computing concepts, infrastructure, and services on Google Cloud.
+                </li>
+                <li>
+                    <strong>Google AI Engineer:</strong>
+                    Focuses on designing, training, and deploying Artificial Intelligence and Machine Learning solutions.
+                </li>
+            </ul>
+        </div>
+
+        <!-- Interests Section -->
+        <div class="section">
+            <h3>Interests</h3>
+            <ul class="item-list">
+                <li>Machine Learning</li>
+                <li>Deep Learning</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Common Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 T Jeevan Sai Yadav | Bangalore Institute of Technology</p>
+    </footer>
+
+    <!-- jQuery CDN and Custom JavaScript -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

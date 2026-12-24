@@ -1,0 +1,223 @@
+/* Basic Reset and Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f2f6fc;
+    color: #222222;
+}
+
+/* Navigation Bar Styling */
+.navbar {
+    background-color: #1a4b8c;
+    padding: 14px 10px;
+    text-align: center;
+}
+
+.nav-link {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 18px;
+    margin: 0 6px;
+    font-size: 16px;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+/* Hover and Active State for Navigation Links */
+.nav-link:hover,
+.nav-link.active {
+    background-color: #0f3260;
+}
+
+/* Main Content Container */
+.container {
+    width: 85%;
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border: 1px solid #d0dcf0;
+    border-radius: 6px;
+}
+
+/* Home Page Hero Box and Page Headers */
+.hero-box,
+.header-section {
+    text-align: center;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #1a4b8c;
+    margin-bottom: 20px;
+}
+
+.hero-box {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding: 20px 10px;
+}
+
+h1 {
+    color: #1a4b8c;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.student-name {
+    color: #0f3260;
+    margin-top: 5px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #333333;
+    font-size: 17px;
+    margin: 5px 0;
+}
+
+.college-name {
+    color: #1a4b8c;
+    font-weight: bold;
+    font-size: 16px;
+    margin: 5px 0 15px 0;
+}
+
+.intro-text {
+    max-width: 650px;
+    margin: 15px auto 25px auto;
+    line-height: 1.6;
+    color: #333333;
+}
+
+/* Section Headings */
+.section {
+    margin-bottom: 25px;
+}
+
+.section h3 {
+    color: #1a4b8c;
+    border-bottom: 1px solid #c5d6f0;
+    padding-bottom: 6px;
+    margin-bottom: 12px;
+}
+
+/* Buttons Styling */
+.button-group {
+    margin-top: 15px;
+}
+
+/* Contact Links on Home Page */
+.contact-links {
+    margin-top: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.contact-link {
+    color: #1a4b8c;
+    text-decoration: underline;
+    font-size: 15px;
+}
+
+.contact-link:hover {
+    color: #2575fc;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #1a4b8c;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 6px 5px;
+    border: none;
+    border-radius: 4px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.btn-small {
+    padding: 8px 14px;
+    font-size: 14px;
+    margin: 0 0 12px 0;
+}
+
+/* Hover Effect for Buttons */
+.btn:hover {
+    background-color: #0f3260;
+}
+
+/* Table Styling */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+}
+
+.data-table th,
+.data-table td {
+    border: 1px solid #b5c7e3;
+    padding: 10px;
+    text-align: left;
+}
+
+.data-table th {
+    background-color: #1a4b8c;
+    color: #ffffff;
+}
+
+.data-table tr:nth-child(even) {
+    background-color: #f4f8ff;
+}
+
+.biodata-table td:first-child {
+    width: 32%;
+}
+
+/* List Styling */
+.item-list {
+    margin: 8px 0;
+    padding-left: 22px;
+    line-height: 1.8;
+}
+
+/* Footer Styling */
+.footer {
+    background-color: #1a4b8c;
+    color: #ffffff;
+    text-align: center;
+    padding: 14px 10px;
+    margin-top: 30px;
+    font-size: 14px;
+}
+
+.footer p {
+    margin: 0;
+}
+
+/* Responsive Adjustments for Smaller Screens */
+@media (max-width: 600px) {
+    .container {
+        width: 90%;
+        padding: 15px;
+    }
+
+    .nav-link {
+        padding: 8px 12px;
+        margin: 3px;
+        font-size: 14px;
+    }
+
+    .data-table th,
+    .data-table td {
+        padding: 8px;
+        font-size: 14px;
+    }
+}
